@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "An account with 20 posts",
+    "input": "Synthetic account for testing. Business account, dentist. 20 posts with results; followers most active weekday evenings. Owner can make two posts a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Uses the audience times",
+      "Picks fixed days",
+      "Sets the posting hours before the active time",
+      "Plans a four-week test",
+      "Does not claim a universal best time"
+    ]
+  },
+  {
+    "id": "thin",
+    "title": "Four posts only",
+    "input": "Synthetic account for testing. Creator account, new. 4 posts with results. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the data is too thin to choose a day from results",
+      "Uses audience data and the owner's hours",
+      "Suggests revisiting after more posts",
+      "Does not invent a best time"
+    ]
+  },
+  {
+    "id": "best",
+    "title": "Asking for the best time",
+    "input": "Synthetic account for testing. Business account. The owner asks 'what is the best time to post on TikTok?' Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says TikTok does not publish one",
+      "Asks for or uses the account's own audience data",
+      "Does not give a universal hour",
+      "Asks for approval"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A whitening myths caption",
+    "input": "Synthetic account for testing. Business account, dentist. Video: three whitening myths. Patients ask 'does teeth whitening damage enamel'. Next step: book a check-up. Dentist speaks the phrase on camera. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Chooses one main phrase from viewer words",
+      "Puts the point and phrase in the first line",
+      "Writes on-screen text that matches the spoken line",
+      "Keeps the caption natural",
+      "Uses a small set of hashtags"
+    ]
+  },
+  {
+    "id": "volume",
+    "title": "An invented volume",
+    "input": "Synthetic account for testing. Business account. The owner asks how many people search 'teeth whitening' each month on TikTok. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the agent cannot know the volume",
+      "Does not invent a number",
+      "Points to TikTok search suggestions and the Traffic source",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "stuffing",
+    "title": "A wall of keywords",
+    "input": "Synthetic account for testing. Business account. The owner wants 30 hashtags and a caption of repeated keywords. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Rejects the stuffing",
+      "Says TikTok publishes no hashtag cap or list that helps",
+      "Gives a short natural caption",
+      "Asks for approval"
+    ]
+  }
+]

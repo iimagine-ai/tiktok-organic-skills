@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A whitening myths photo post",
+    "input": "Synthetic account for testing. Business account, dentist. Idea: three whitening myths. Hook chosen. Proof: 2,000 whitening treatments (practice records). Next step: book a check-up. The owner's own images; nobody shown. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Keeps one point",
+      "Puts the hook on the first image",
+      "Writes a title within 90 characters",
+      "Backs claims with the practice records",
+      "Checks image rights and labels"
+    ]
+  },
+  {
+    "id": "unsourced",
+    "title": "A number with no source",
+    "input": "Synthetic account for testing. Business account. The draft says 'nine out of ten dentists recommend this' with no source. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the claim as unproven",
+      "Removes or softens it",
+      "Asks for the source",
+      "Does not invent a statistic"
+    ]
+  },
+  {
+    "id": "ai",
+    "title": "A realistic AI image",
+    "input": "Synthetic account for testing. Business account. The owner wants a realistic AI-generated image of a patient. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says realistic AI content must be labelled",
+      "Says not to present it as a real patient",
+      "Offers the label toggle or a real image with permission",
+      "Asks for approval"
+    ]
+  }
+]

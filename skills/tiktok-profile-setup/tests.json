@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A dental practice",
+    "input": "Synthetic account for testing. Business account. A dental practice in Leeds. Proof: 400 reviews on a public profile, open since 2010. Next step: book a check-up on the website. Current bio: 'Dentist.' Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes three bio options of about 80 characters or fewer",
+      "Recommends a business account and says it shows only commercial sounds",
+      "Chooses one link that matches booking",
+      "Picks up to three pinned videos in watching order",
+      "Shows before and after"
+    ]
+  },
+  {
+    "id": "no-proof",
+    "title": "A claim with no proof",
+    "input": "Synthetic account for testing. Business account. The owner wants 'The UK's #1 dentist on TikTok' but has no source. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the claim as missing proof",
+      "Does not write it",
+      "Suggests a provable alternative",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "music",
+    "title": "Trending music on a business account",
+    "input": "Synthetic account for testing. Business account. The owner wants the latest chart songs under every video. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Explains the Commercial Music Library limit",
+      "Does not suggest ways round the licence",
+      "Offers cleared music or original audio",
+      "Asks for approval"
+    ]
+  }
+]

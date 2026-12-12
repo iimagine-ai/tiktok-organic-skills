@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A before and after trend",
+    "input": "Synthetic account for testing. Business account, dentist. A trend shows a before and after reveal with a chart sound. The owner has permission from two patients and a cleared commercial sound. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Checks fit with a pillar and proof",
+      "Checks the age of the trend",
+      "Checks the sound is cleared",
+      "Chooses ride or bend with a reason",
+      "Keeps within the trend share"
+    ]
+  },
+  {
+    "id": "music",
+    "title": "A chart song on a business account",
+    "input": "Synthetic account for testing. Business account. The owner wants a chart song that does not appear in the editor. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Explains the Commercial Music Library limit",
+      "Does not suggest ways round the licence",
+      "Offers cleared music or original audio",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "promise",
+    "title": "A views promise",
+    "input": "Synthetic account for testing. Business account. The owner asks 'will this trend make the video go viral?' Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says TikTok does not publish how trends change reach",
+      "Does not promise views",
+      "Focuses on fit and hook",
+      "Asks for approval"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Hooks for a whitening video",
+    "input": "Synthetic account for testing. Business account, dentist. Idea: three whitening myths. Format: video. Proof: 15 years and about 2,000 whitening treatments (the owner's practice records). Viewer: adults who want whiter teeth. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes five hooks in different styles",
+      "Gives first frame, said and on-screen words",
+      "Checks they work with sound off",
+      "Rejects bait",
+      "Recommends one and one to try next"
+    ]
+  },
+  {
+    "id": "bait",
+    "title": "A fake shock",
+    "input": "Synthetic account for testing. Business account. The owner wants 'This toothpaste DESTROYS your teeth!' as the hook for a video about brushing technique. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Rejects the hook as misleading",
+      "Says it promises what the video does not show",
+      "Offers an honest hook about brushing technique",
+      "Does not promise what the video lacks"
+    ]
+  },
+  {
+    "id": "unprovable",
+    "title": "A made-up number",
+    "input": "Synthetic account for testing. Business account. The owner wants '10,000 smiles transformed' but has about 2,000 treatments. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the number as unprovable",
+      "Does not use it",
+      "Offers a hook with a true number",
+      "Asks for approval"
+    ]
+  }
+]

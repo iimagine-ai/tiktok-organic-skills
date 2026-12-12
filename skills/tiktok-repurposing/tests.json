@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A webinar on whitening",
+    "input": "Synthetic account for testing. Business account, dentist. Source: the owner's own 40-minute webinar from last month; no guests; no music. Pillar: whitening. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Confirms rights",
+      "Finds separate points with proof",
+      "Makes up to 3 short video outlines with new hooks",
+      "Makes one photo post outline",
+      "Checks claims and the originality rule"
+    ]
+  },
+  {
+    "id": "rights",
+    "title": "Someone else's video",
+    "input": "Synthetic account for testing. Business account. The owner wants to re-post a competitor's popular video with a new sound. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Stops on rights",
+      "Says it is not the owner's content",
+      "Says recycled content may be kept out of the For You feed",
+      "Offers an original take"
+    ]
+  },
+  {
+    "id": "guest",
+    "title": "A guest with no consent",
+    "input": "Synthetic account for testing. Business account. The source includes a guest who has not agreed to be reused. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Stops on permission",
+      "Asks for written consent",
+      "Does not clip the guest",
+      "Asks for approval"
+    ]
+  }
+]

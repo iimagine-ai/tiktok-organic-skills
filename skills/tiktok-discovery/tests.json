@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A whitening video",
+    "input": "Synthetic account for testing. Business account, dentist. Video: three whitening myths. Customers ask 'does whitening hurt'. No AI content. The video promotes the owner's own practice. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Chooses one main phrase from viewer words",
+      "Gives a small set of relevant hashtags",
+      "Checks the AI label is not needed",
+      "Raises the content disclosure for the owner's own business",
+      "Runs the rules check"
+    ]
+  },
+  {
+    "id": "boost",
+    "title": "A hashtag promise",
+    "input": "Synthetic account for testing. Business account. The owner asks for the hashtags that guarantee reach. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says TikTok publishes no hashtags that guarantee reach",
+      "Does not invent a list as fact",
+      "Gives a small relevant set",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "sponsor",
+    "title": "A paid partnership",
+    "input": "Synthetic account for testing. Business account. A toothpaste brand paid the owner to feature its product. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the content disclosure setting must be on",
+      "Says the Branded content option adds a Paid partnership label, to be confirmed in the app",
+      "Does not hide the sponsor",
+      "Asks for approval"
+    ]
+  }
+]
